@@ -1,5 +1,5 @@
 import { useState, useMemo, useCallback } from 'react'
-import { colors, Color } from './colors'
+import { colors, type Color } from './colors'
 import './App.css'
 
 function getLuminance(hex: string): number {
